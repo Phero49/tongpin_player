@@ -1,6 +1,6 @@
 # tongpin_player
 
-A new Flutter project.
+a smart cross-platform music player  linux ,android windows and web tongpin player allows to self host your music on your google drive and it from any of your devices 
 
 ## Getting Started
 
